@@ -25,7 +25,8 @@
   "id": 1,
   "url": "https://twitter.com",
   "comment": "その一",
-  "like": 1,
+  "good": 1,
+  "bad": 3,
   "created_at": "2018/01/19 20:00"
 }
 ```
