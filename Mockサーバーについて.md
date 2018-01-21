@@ -31,6 +31,44 @@
 }
 ```
 
+## POST /articles
+記事情報を新規投稿する
+**Request**
+```
+{
+  "id": 10,
+  "url": "https://facebook.com",
+  "comment": "その十",
+  "good": 20,
+  "bad": 3,
+  "created_at": "2018/01/19 10:00"
+}
+```
+
+**Response**
+```
+[リクエストのコピー]
+```
+
+## PUT /articles/[id]
+記事情報を更新する
+**Request**
+```
+{
+  "id": 10,
+  "url": "https://facebook.com",
+  "comment": "その十ですぅ！！！",
+  "good": 2000,
+  "bad": 3,
+  "created_at": "2018/01/19 10:00"
+}
+```
+
+**Response**
+```
+[リクエストのコピー]
+```
+
 ## GET /coinIds
 アセット情報登録画面の登録可能コイン選択肢用にコインIDとコインの名前をオブジェクトの配列として返す
 
