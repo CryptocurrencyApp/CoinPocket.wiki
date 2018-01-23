@@ -110,7 +110,8 @@
 ```
 {
   "id": "bitcoin",
-  "name": "Bitcoin"
+  "name": "Bitcoin",
+  "symbol": "BTC"
 }
 ```
 
