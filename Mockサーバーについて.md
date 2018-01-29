@@ -105,15 +105,7 @@
 **Request**
 ```
 {
-  "uid": 10,
   "is_add": false
-}
-```
-
-**Response**
-```
-{
-  "is_add": false //falseの場合はgoodが取り消されたと判断
 }
 ```
 
@@ -123,15 +115,7 @@
 **Request**
 ```
 {
-  "uid": 10,
   "is_add": false
-}
-```
-
-**Response**
-```
-{
-  "is_add": false //falseの場合はgoodが取り消されたと判断
 }
 ```
 
