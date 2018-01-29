@@ -124,7 +124,7 @@
 ```
 {
   "uid": 10,
-  "is_add": false,
+  "is_add": false
 }
 ```
 
