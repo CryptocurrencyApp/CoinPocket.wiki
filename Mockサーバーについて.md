@@ -99,9 +99,72 @@
 }
 ```
 
+## POST /articles/[id]/good
+記事に対して新規のgood
+
+**Request**
+```
+{
+  "uid": 10,
+  "created_at": "2018/01/19 10:00"
+}
+```
+
 **Response**
 ```
-[リクエストのコピー]
+成功か否か
+```
+
+## PUT /articles/[id]/good
+記事に対してgoodの変更
+
+**Request**
+```
+{
+  "uid": 10,
+  "created_at": "2018/01/19 10:00"
+}
+```
+
+**Response**
+```
+{
+  "is_add": false //falseの場合はgoodが取り消されたと判断
+}
+```
+
+## POST /articles/[id]/bad
+記事に対して新規のbad
+
+**Request**
+```
+{
+  "uid": 10,
+  "created_at": "2018/01/19 10:00"
+}
+```
+
+**Response**
+```
+成功か否か
+```
+
+## PUT /articles/[id]/bad
+記事に対してbadの変更
+
+**Request**
+```
+{
+  "uid": 10,
+  "created_at": "2018/01/19 10:00"
+}
+```
+
+**Response**
+```
+{
+  "is_add": false //falseの場合はgoodが取り消されたと判断
+}
 ```
 
 ## GET /coinIds
