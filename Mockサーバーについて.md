@@ -110,11 +110,6 @@
 }
 ```
 
-**Response**
-```
-成功か否か
-```
-
 ## PUT /articles/[id]/good
 記事に対してgoodの変更
 
@@ -142,11 +137,6 @@
   "uid": 10,
   "created_at": "2018/01/19 10:00"
 }
-```
-
-**Response**
-```
-成功か否か
 ```
 
 ## PUT /articles/[id]/bad
