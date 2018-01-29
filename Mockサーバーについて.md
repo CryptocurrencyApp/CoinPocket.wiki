@@ -17,7 +17,7 @@
 ```
 
 ## POST /assets
-ユーザーの持っているコイン種類・枚数をを新規登録
+ユーザーの持っているコイン種類・枚数を新規登録
 
 **Request**
 ```
@@ -99,17 +99,6 @@
 }
 ```
 
-## POST /articles/[id]/good
-記事に対して新規のgood
-
-**Request**
-```
-{
-  "uid": 10,
-  "created_at": "2018/01/19 10:00"
-}
-```
-
 ## PUT /articles/[id]/good
 記事に対してgoodの変更
 
@@ -117,7 +106,7 @@
 ```
 {
   "uid": 10,
-  "created_at": "2018/01/19 10:00"
+  "is_add": false
 }
 ```
 
@@ -128,17 +117,6 @@
 }
 ```
 
-## POST /articles/[id]/bad
-記事に対して新規のbad
-
-**Request**
-```
-{
-  "uid": 10,
-  "created_at": "2018/01/19 10:00"
-}
-```
-
 ## PUT /articles/[id]/bad
 記事に対してbadの変更
 
@@ -146,7 +124,7 @@
 ```
 {
   "uid": 10,
-  "created_at": "2018/01/19 10:00"
+  "is_add": false,
 }
 ```
 
