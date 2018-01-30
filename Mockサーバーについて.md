@@ -55,6 +55,7 @@
 ```
 {
   "id": 1,
+  "user_id": "xxx",
   "user_name": "がちゃたろう1",
   "url": "https://twitter.com",
   "comment": "その一",
@@ -71,6 +72,7 @@
 ```
 {
   "id": 10,
+  "user_id": "xxx",
   "url": "https://facebook.com",
   "comment": "その十",
   "good": 20,
@@ -91,6 +93,7 @@
 ```
 {
   "id": 10,
+  "user_id": "xxx",
   "url": "https://facebook.com",
   "comment": "その十ですぅ！！！",
   "good": 2000,
