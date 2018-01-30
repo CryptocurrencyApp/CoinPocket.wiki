@@ -17,6 +17,82 @@
 }
 ```
 
+## GET /users/:id
+ユーザ情報の取得
+**Response**
+```
+{
+  "name": "hoge",
+  "password": "fkdsalhf@wgtoiht2okdsangat:lkdhg4t",
+  "sex": "man",
+  "birthday": "1996/01/01",
+  "created_at": "2018/01/01/00:00:00"
+}
+```
+
+## PUT /users/:id
+ユーザを編集
+
+**Request**
+```
+{
+  "name": "hoge",
+  "password": "fkdsalhf@wgtoiht2okdsangat:lkdhg4t",
+  "sex": "man",
+  "birthday": "1996/01/01"
+}
+```
+
+## GET /users/:id/articles
+ユーザ一人の投稿一覧
+
+**Response**
+```
+[{
+  "id": 1,
+  "user_id": "xxx",
+  "user_name": "がちゃたろう1",
+  "url": "https://twitter.com",
+  "comment": "その一",
+  "good": 1,
+  "bad": 3,
+  "created_at": "2018/01/19 20:00"
+},...
+]
+```
+
+## GET /users/:id/articles/:id
+ユーザ1人の1投稿表示
+
+**Response**
+```
+{
+  "id": 1,
+  "user_id": "xxx",
+  "user_name": "がちゃたろう1",
+  "url": "https://twitter.com",
+  "comment": "その一",
+  "good": 1,
+  "bad": 3
+}
+```
+
+## PUT /users/:id/articles/:id
+ユーザ一人の投稿編集
+
+**Request**
+```
+{
+  "id": 1,
+  "user_id": "xxx",
+  "user_name": "がちゃたろう1",
+  "url": "https://twitter.com",
+  "comment": "その一",
+  "good": 1,
+  "bad": 3
+}
+```
+
 ## GET /assets
 ユーザーの持っているコインの種類名と保有枚数をオブジェクトの配列として返す
 
@@ -26,7 +102,7 @@
   "id": "ripple",
   "amount": 10.0011,
   "price_jpy": 129.46737
-},
+}
 ```
 
 ## POST /assets
