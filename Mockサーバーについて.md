@@ -4,6 +4,19 @@
 
 # エンドポイント
 
+## POST /users
+ユーザを新規登録
+
+**Request**
+```
+{
+  "name": "hoge",
+  "password": "fkdsalhf@wgtoiht2okdsangat:lkdhg4t",
+  "sex": "man",
+  "birthday": "1996/01/01"
+}
+```
+
 ## GET /assets
 ユーザーの持っているコインの種類名と保有枚数をオブジェクトの配列として返す
 
