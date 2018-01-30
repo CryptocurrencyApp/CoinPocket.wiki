@@ -152,3 +152,31 @@ id,jpyでの価格,以前の価格に比べての上下比などをオブジェ�
   "market_cap_jpy": "21846812417074"
 }
 ```
+
+## POST /login
+ログインする
+
+### サンプル
+
+**request**
+```
+{
+  "email": "example@example.com",
+  "password": "<SHA-256 hashed password>"
+} 
+```
+
+**response**
+success 200
+```
+{
+  "userId": "<user id>"
+}
+```
+
+other error 4XX, 5XX
+```
+{
+  "message": "<error message>"
+}
+```
