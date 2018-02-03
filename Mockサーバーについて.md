@@ -11,7 +11,9 @@
 ```
 {
   "name": "hoge",
+  "user_id": "xlkt1a2x204f",
   "password": "fkdsalhf@wgtoiht2okdsangat:lkdhg4t",
+  "mail": "example@example.com",
   "sex": "man",
   "birthday": "1996/01/01"
 }
@@ -23,7 +25,9 @@
 ```
 {
   "name": "hoge",
+  "user_id": "xlkt1a2x204f",
   "password": "fkdsalhf@wgtoiht2okdsangat:lkdhg4t",
+  "mail": "example@example.com",
   "sex": "man",
   "birthday": "1996/01/01",
   "created_at": "2018/01/01/00:00:00"
@@ -37,7 +41,9 @@
 ```
 {
   "name": "hoge",
+
   "password": "fkdsalhf@wgtoiht2okdsangat:lkdhg4t",
+  "mail": "example@example.com",
   "sex": "man",
   "birthday": "1996/01/01"
 }
@@ -50,7 +56,7 @@
 ```
 [{
   "id": 1,
-  "user_id": "xxx",
+  "user_id": "3kba03hba93u9g",
   "user_name": "がちゃたろう1",
   "url": "https://twitter.com",
   "comment": "その一",
@@ -68,7 +74,7 @@
 ```
 {
   "id": 1,
-  "user_id": "xxx",
+  "user_id": "3kba03hba93u9g",
   "user_name": "がちゃたろう1",
   "url": "https://twitter.com",
   "comment": "その一",
@@ -84,7 +90,7 @@
 ```
 {
   "id": 1,
-  "user_id": "xxx",
+  "user_id": "3kba03hba93u9g",
   "user_name": "がちゃたろう1",
   "url": "https://twitter.com",
   "comment": "その一",
