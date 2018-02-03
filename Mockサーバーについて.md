@@ -26,7 +26,6 @@
 {
   "name": "hoge",
   "user_id": "xlkt1a2x204f",
-  "password": "fkdsalhf@wgtoiht2okdsangat:lkdhg4t",
   "mail": "example@example.com",
   "sex": "man",
   "birthday": "1996/01/01",
