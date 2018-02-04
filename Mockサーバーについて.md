@@ -25,10 +25,10 @@
 ```
 {
   "name": "hoge",
-  "user_id": "xlkt1a2x204f",
+  "id": "xlkt1a2x204f",
   "mail": "example@example.com",
   "sex": "man",
-  "birthday": "1996/01/01",
+  "birthday": "1996/01/01/00:00:00",
   "created_at": "2018/01/01/00:00:00"
 }
 ```
@@ -40,11 +40,10 @@
 ```
 {
   "name": "hoge",
-
   "password": "fkdsalhf@wgtoiht2okdsangat:lkdhg4t",
   "mail": "example@example.com",
   "sex": "man",
-  "birthday": "1996/01/01"
+  "birthday": "1996/01/01/00:00:00"
 }
 ```
 
