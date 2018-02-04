@@ -26,6 +26,5 @@
 - id: string
 - user_id: ref(user(id))
 - amount: double
-- price_jpy: double
 - created_at: date
 - update_at: date
