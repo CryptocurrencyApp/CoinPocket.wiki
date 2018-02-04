@@ -6,6 +6,7 @@
 - birthday: date
 - mail: string
 - hashed_password: string
+- salt: string
 - created_at: date
 - updated_at: date
 
