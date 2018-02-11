@@ -116,6 +116,7 @@
 ```
 {
   "id": "lisk",
+  "user_id": "ahaha0807_alg",
   "amount": 0.5
 }
 ```
