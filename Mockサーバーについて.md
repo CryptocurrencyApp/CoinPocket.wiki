@@ -65,36 +65,12 @@
 ]
 ```
 
-## GET /users/:id/articles/:id
-ユーザ1人の1投稿表示
+## DELETE /users/:id/articles/:id
+ユーザ一人の投稿削除
 
 **Response**
 ```
-{
-  "id": 1,
-  "user_id": "3kba03hba93u9g",
-  "user_name": "がちゃたろう1",
-  "url": "https://twitter.com",
-  "comment": "その一",
-  "good": 1,
-  "bad": 3
-}
-```
-
-## PUT /users/:id/articles/:id
-ユーザ一人の投稿編集
-
-**Request**
-```
-{
-  "id": 1,
-  "user_id": "3kba03hba93u9g",
-  "user_name": "がちゃたろう1",
-  "url": "https://twitter.com",
-  "comment": "その一",
-  "good": 1,
-  "bad": 3
-}
+StatusCode: 200
 ```
 
 ## GET /assets
