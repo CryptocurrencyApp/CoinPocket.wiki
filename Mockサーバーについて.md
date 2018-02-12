@@ -180,23 +180,7 @@
 [リクエストのコピー]
 ```
 
-## PUT /articles/[id]
-記事情報を更新する
-
-**Request**
-```
-{
-  "id": 10,
-  "user_id": "xxx",
-  "url": "https://facebook.com",
-  "comment": "その十ですぅ！！！",
-  "good": 2000,
-  "bad": 3,
-  "created_at": "2018/01/19 10:00"
-}
-```
-
-## PUT /articles/[id]/good
+## PUT users/[id]/articles/[id]/good
 記事に対してgoodの変更
 
 **Request**
@@ -206,7 +190,7 @@
 }
 ```
 
-## PUT /articles/[id]/bad
+## PUT users/[id]/articles/[id]/bad
 記事に対してbadの変更
 
 **Request**
