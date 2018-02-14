@@ -133,10 +133,10 @@ StatusCode: 200
   "created_at": "2018/01/19 20:00",
   "site": {
     "url": "https://twitter.com",
-    "site_title": "Twitter",
-    "site_image": "hogehoge.png",
-    "site_name:": "twitter",
-    "site_favicon": "aa.png"
+    "title": "Twitter",
+    "image": "hogehoge.png",
+    "name:": "twitter",
+    "favicon": "aa.png"
   }
 }
 ```
